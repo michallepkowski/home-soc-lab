@@ -1,0 +1,19 @@
+# Secrets and local config
+.env
+*.env
+secrets/
+
+# VM images and large files
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.ova
+*.ovf
+*.dmp
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
